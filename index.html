@@ -636,7 +636,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   f.addEventListener('submit',function(e){
     e.preventDefault();err.style.display='none';
     var d=new FormData(f);
+    if(!(d.get('company')||'').trim())return fail('会社名をご入力ください（設立予定の方は予定の名称）。');
     if(!d.get('name'))return fail('お名前をご入力ください。');
+    if(((d.get('tel')||'').match(/\d/g)||[]).length<10)return fail('電話番号をご確認ください。');
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.get('email')||''))return fail('メールアドレスをご確認ください。');
     btn.disabled=true;btn.style.opacity=.6;
     fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams(d)}).then(function(){
