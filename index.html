@@ -555,7 +555,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </ul>
       <p class="kpi-note">※収支は加盟店モデル（3年目から定期巡回を追加するプラン）のシミュレーションで、成果・収益を保証するものではありません。</p>
       <div class="hero-cta">
-        <a class="btn btn-req" href="#request"><span>まずは加盟資料を請求する<span class="sub">お名前とメールだけ・30秒で資料24P＋収支シミュレーションが届きます</span></span></a>
+        <a class="btn btn-req" href="#request"><span>まずは加盟資料を請求する<span class="sub">1分の入力で、加盟説明資料と収支シミュレーションが届きます</span></span></a>
         <a class="btn btn-ghost" href="#area">無料エリア診断について</a>
       </div>
       <div class="hero-pres"><img src="assets/lp/president.jpg" alt="代表 大西晃志" width="720" height="885"><p><b>「まずは気軽に話しましょう」</b><br>株式会社solmano 代表 大西晃志<br><small>介護業界12年・直営5店舗を運営</small></p></div>
@@ -803,7 +803,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div><b>✓</b>地域の公募状況により初年度から定期巡回を始める場合は、8ヶ月目に回収、3年累計6,787万円のモデルです。</div>
     </div>
     <div class="simpdf" data-rv>
-      <a class="btn btn-gold" href="#request"><span>収支シミュレーションを受け取る（PDF）<span class="sub">お名前とメールだけで、すぐに届きます</span></span></a>
+      <a class="btn btn-gold" href="#request"><span>収支シミュレーションを受け取る（PDF）<span class="sub">1分の入力で、すぐに届きます</span></span></a>
       <a class="btn btn-ghost" href="#request"><span>加盟説明資料を受け取る（PDF）<span class="sub">事業モデル・収支・本部サポートまで全26ページ</span></span></a>
       <p>プランA・プランBの比較、前提条件、月ごとの売上・人件費・諸費用・利益をすべて掲載した試算資料です。</p>
       <a class="btn btn-req" href="#request"><span>事業説明（オンライン30分）を申し込む<span class="sub">資料請求フォームから日程をお選びいただけます</span></span></a>
@@ -1007,27 +1007,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="lead">加盟説明資料（24P）と3年間の収支シミュレーションを、すぐに自動でお届けします。あわせて、事業説明（オンライン30分）の日程もお選びいただけます。</p>
     <ol class="rflow"><li><span>STEP 1</span>資料請求</li><li><span>STEP 2</span>メールで資料受け取り</li><li><span>STEP 3</span>事業説明（30分）</li></ol>
     <form class="rform" id="rform" novalidate>
-      <div class="two">
-        <label>お名前<em>必須</em><input name="name" autocomplete="name" required maxlength="60" placeholder="山田 太郎"></label>
-        <label>メールアドレス<em>必須</em><input name="email" type="email" autocomplete="email" required maxlength="120" placeholder="example@mail.com"></label>
-      </div>
+      <label>会社名<em>必須</em><input name="company" autocomplete="organization" required maxlength="80" placeholder="株式会社〇〇（設立予定も可）"></label>
+      <label>お名前<em>必須</em><input name="name" autocomplete="name" required maxlength="60" placeholder="山田 太郎"></label>
+      <label>メールアドレス<em>必須</em><input name="email" type="email" autocomplete="email" required maxlength="120" placeholder="example@mail.com"></label>
+      <label>電話番号<em>必須</em><input name="tel" type="tel" autocomplete="tel" required maxlength="30" placeholder="090-0000-0000"></label>
       <label>開業希望エリア<i>任意</i><input name="area" maxlength="80" placeholder="例：埼玉県さいたま市"></label>
-      <details class="more"><summary>電話番号・会社名・ご質問なども伝える（任意）</summary>
-      <div class="two">
-        <label>電話番号<i>任意</i><input name="tel" type="tel" autocomplete="tel" maxlength="30" placeholder="090-0000-0000"></label>
-        <label>会社名<i>任意・予定でも可</i><input name="company" autocomplete="organization" maxlength="80"></label>
-      </div>
       <div class="two">
         <label>開業希望時期<i>任意</i><select name="timing"><option value="">選択してください</option><option>半年以内</option><option>1年以内</option><option>1年以上先</option><option>未定・情報収集中</option></select></label>
       <label>現在のご状況<i>任意</i><select name="status"><option value="">選択してください</option><option>介護事業を経営している</option><option>介護以外の事業を経営している</option><option>介護の仕事をしていて独立を検討</option><option>その他・会社員など</option></select></label>
       </div>
       <label>ご質問・ご相談<i>任意</i><textarea name="message" rows="4" maxlength="2000"></textarea></label>
-      </details>
       <div class="hp" aria-hidden="true"><label>website<input name="website" tabindex="-1" autocomplete="off"></label></div>
       <input type="hidden" name="src" id="rsrc">
       <p class="agree">送信すると<a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>に同意したものとみなします。</p>
       <p class="err" id="rerr"></p>
-      <button class="btn btn-req" type="submit" id="rbtn"><span>無料で資料を受け取る<span class="sub">お名前とメールだけ・30秒／加盟の義務はありません</span></span></button>
+      <button class="btn btn-req" type="submit" id="rbtn"><span>無料で資料を受け取る<span class="sub">1分で完了・加盟の義務はありません</span></span></button>
     </form>
     <div class="rthanks" id="rthanks" tabindex="-1">
       <h3>お申し込みありがとうございます</h3>
@@ -1109,7 +1103,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   f.addEventListener('submit',function(e){
     e.preventDefault();err.style.display='none';
     var d=new FormData(f);
+    if(!(d.get('company')||'').trim())return fail('会社名をご入力ください（設立予定の方は予定の名称）。');
     if(!d.get('name'))return fail('お名前をご入力ください。');
+    if(((d.get('tel')||'').match(/\d/g)||[]).length<10)return fail('電話番号をご確認ください。');
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.get('email')||''))return fail('メールアドレスをご確認ください。');
     btn.disabled=true;btn.style.opacity=.6;
     fetch(ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams(d)}).then(function(){
