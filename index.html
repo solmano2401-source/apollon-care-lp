@@ -566,22 +566,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="req" id="reqbox">
       <form class="rform" id="rform" novalidate>
-        <div class="two">
-          <label>お名前<em>必須</em><input name="name" autocomplete="name" required maxlength="60" placeholder="山田 太郎"></label>
-          <label>メールアドレス<em>必須</em><input name="email" type="email" autocomplete="email" required maxlength="120" placeholder="example@mail.com"></label>
-        </div>
+        <label>会社名<em>必須</em><input name="company" autocomplete="organization" required maxlength="80" placeholder="株式会社〇〇（設立予定も可）"></label>
+        <label>お名前<em>必須</em><input name="name" autocomplete="name" required maxlength="60" placeholder="山田 太郎"></label>
+        <label>メールアドレス<em>必須</em><input name="email" type="email" autocomplete="email" required maxlength="120" placeholder="example@mail.com"></label>
+        <label>電話番号<em>必須</em><input name="tel" type="tel" autocomplete="tel" required maxlength="30" placeholder="090-0000-0000"></label>
         <label>開業希望エリア<i>任意</i><input name="area" maxlength="80" placeholder="例：埼玉県さいたま市"></label>
-        <details class="more"><summary>電話番号・会社名・ご質問なども伝える（任意）</summary>
-          <div class="two">
-            <label>電話番号<i>任意</i><input name="tel" type="tel" autocomplete="tel" maxlength="30" placeholder="090-0000-0000"></label>
-            <label>会社名<i>任意・予定でも可</i><input name="company" autocomplete="organization" maxlength="80"></label>
-          </div>
-          <div class="two">
+        <div class="two">
             <label>開業希望時期<i>任意</i><select name="timing"><option value="">選択してください</option><option>半年以内</option><option>1年以内</option><option>1年以上先</option><option>未定・情報収集中</option></select></label>
             <label>現在のご状況<i>任意</i><select name="status"><option value="">選択してください</option><option>介護事業を経営している</option><option>介護以外の事業を経営している</option><option>介護の仕事をしていて独立を検討</option><option>その他・会社員など</option></select></label>
           </div>
           <label>ご質問・ご相談<i>任意</i><textarea name="message" rows="4" maxlength="2000"></textarea></label>
-        </details>
         <div class="hp" aria-hidden="true"><label>website<input name="website" tabindex="-1" autocomplete="off"></label></div>
         <input type="hidden" name="src" id="rsrc">
         <p class="agree">送信すると<a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>に同意したものとみなします。</p>
