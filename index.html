@@ -11,7 +11,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>【0次加盟 募集中】訪問介護フランチャイズ「アポロンケア」加盟店募集｜株式会社solmano</title>
-<meta name="description" content="訪問介護フランチャイズ「アポロンケア」加盟店募集。加盟店モデルは単月黒字3ヶ月目・投資回収11ヶ月目・3年目の営業利益率約31%（シミュレーション）。既存の直営3店舗はすべて黒字・投資回収済み。0次加盟の加盟金150万円（税別）・ロイヤリティ総売上5%。">
+<meta name="description" content="訪問介護フランチャイズ「アポロンケア」加盟店募集。加盟店モデルは単月黒字3ヶ月目・投資回収11ヶ月目・2年目の営業利益約1,767万円（シミュレーション）。既存の直営3店舗はすべて黒字・投資回収済み。0次加盟の加盟金150万円（税別）・ロイヤリティ売上総額の5%。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="アポロンケア 加盟店募集">
 <meta property="og:title" content="訪問介護フランチャイズ「アポロンケア」加盟店募集">
@@ -79,7 +79,7 @@ b,strong{font-weight:700}
 .hero p.lead{color:var(--body);margin-bottom:24px;max-width:640px}
 .facts{display:grid;grid-template-columns:1fr;border-top:1px solid var(--line);margin-bottom:24px}
 .facts div{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.92rem}
-.facts dt{color:var(--muted)}
+.facts dt{color:var(--muted);flex-shrink:0;white-space:nowrap}
 .facts dd{font-weight:700;text-align:right}
 .hero-cta{display:grid;gap:10px}
 
@@ -90,7 +90,7 @@ b,strong{font-weight:700}
 .tbl .r{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .tbl tr.em td{font-weight:700}
 .tbl td{word-break:auto-phrase}
-.tbl small{display:block;font-size:.74rem;color:var(--muted)}
+.tbl small{display:block;font-size:.74rem;color:var(--muted);white-space:normal}
 .tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 
 /* stores */
@@ -119,6 +119,7 @@ b,strong{font-weight:700}
 
 /* terms */
 .terms{display:grid;gap:28px}
+.terms>div{min-width:0}
 .terms h3{font-size:1rem;margin-bottom:10px}
 
 /* support */
@@ -220,7 +221,28 @@ b,strong{font-weight:700}
   .keyline b{font-size:1.5rem}
   .msg-photo{aspect-ratio:16/9;object-position:50% 25%}
 }
+.stat4{display:grid;gap:12px;margin-bottom:28px}
+.stat4>div{background:#fff;border:1px solid var(--line);border-radius:4px;padding:18px}
+.stat4 span{display:block;font-size:.8rem;color:var(--muted)}
+.stat4 b{display:block;font-family:"Noto Serif JP",serif;font-size:1.7rem;color:var(--ink);line-height:1.3;margin:4px 0;font-feature-settings:"tnum"}
+.stat4 small{display:block;font-size:.8rem;color:var(--body);line-height:1.7}
+.cycle{border:1px solid var(--line);border-radius:4px;padding:20px;background:#fff;margin-bottom:20px}
+.cycle h3{font-size:1rem;margin-bottom:12px}
+.cycle ol{list-style:none;display:grid;gap:8px;counter-reset:c;margin-bottom:12px}
+.cycle li{counter-increment:c;position:relative;padding:10px 12px 10px 44px;border-radius:4px;font-size:.92rem;font-weight:700}
+.cycle li::before{content:counter(c);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:22px;height:22px;border-radius:50%;color:#fff;font-size:.76rem;display:flex;align-items:center;justify-content:center}
+.cycle.bad{border-top:3px solid var(--warm)}
+.cycle.bad li{background:#FBF3EE;color:#6B3412}.cycle.bad li::before{background:var(--warm)}
+.cycle.good{border-top:3px solid var(--accent)}
+.cycle.good li{background:#EEF4F6;color:var(--accent)}.cycle.good li::before{background:var(--accent)}
+.cycle p{font-size:.88rem;color:var(--body)}
+@media(min-width:600px) and (max-width:999px){.stat4{grid-template-columns:1fr 1fr}}
 @media(min-width:1000px){
+  .stat4{grid-template-columns:repeat(4,1fr)}
+  .cycle ol{grid-template-columns:repeat(5,1fr)}
+  .cycle li{padding:40px 10px 12px;text-align:center;font-size:.86rem}
+  .cycle li::before{left:50%;top:10px;transform:translateX(-50%)}
+
   .gnav{display:flex}
   .logo small{display:block}
   .hero{padding:48px 0 80px}
@@ -273,29 +295,86 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <img class="hero-img" src="assets/lp/staff-group.webp" alt="株式会社solmanoの訪問介護スタッフ" width="1179" height="788" fetchpriority="high">
     <div class="hero-body">
       <p class="label">訪問介護フランチャイズ「アポロンケア」加盟店募集</p>
-      <h1>埼玉で訪問介護を運営する<br>私たちの仕組みを、<br>あなたの地域で。</h1>
-      <p class="lead">アポロンケアは、埼玉県で訪問介護・定期巡回の事業所を運営する株式会社solmanoのフランチャイズです。採用・営業・請求まで、直営の事業所で実際に使っている方法をお渡しします。</p>
+      <h1>訪問介護を、<br>あなたの地域に。</h1>
+      <p class="lead">訪問介護が足りなくなっている理由と、私たちがフランチャイズを始めた理由をお伝えします。運営本部は、埼玉県で訪問介護の事業所を運営する株式会社solmanoです。</p>
       <dl class="facts">
-        <div><dt>直営事業所</dt><dd>5か所（埼玉県）</dd></div>
+        <div><dt>直営</dt><dd>5店舗<small style="display:block;font-weight:400;font-size:.8rem;color:var(--muted)">既存3店舗はすべて黒字・投資回収済み</small></dd></div>
         <div><dt>加盟金</dt><dd>150万円（0次加盟・税別）</dd></div>
         <div><dt>ロイヤリティ</dt><dd>売上総額の5%</dd></div>
-        <div><dt>投資回収（試算）</dt><dd>開業11ヶ月目</dd></div>
+        <div><dt>回収（加盟店モデル）</dt><dd>開業11ヶ月目</dd></div>
       </dl>
       <div class="hero-cta">
         <a class="btn btn-main" href="#request">資料を請求する（無料）</a>
-        <a class="btn btn-sub" href="#simulation">収支の試算を見る</a>
+        <a class="btn btn-sub" href="#simulation">数字を先に見る</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec" id="company">
+<section class="sec" id="issue">
+  <div class="wrap">
+    <div class="sh">
+      <span class="no">01　訪問介護は、なぜ足りないのか</span>
+      <h2>必要な人は増えているのに、訪問介護は地域から消えています。</h2>
+    </div>
+    <div class="stat4">
+      <div><span>訪問介護の有効求人倍率（2023年度）</span><b>14.14倍</b><small>施設の介護は3.24倍。4倍以上の取り合いです。</small></div>
+      <div><span>2025年に事業をやめた訪問介護の会社</span><b>556社</b><small>倒産91件（3年連続で最多）＋休廃業・解散465件。1日約1.5社。</small></div>
+      <div><span>要介護（要支援）認定者</span><b>244万→720万人</b><small>介護保険が始まった2000年度から2024年度で約3倍。</small></div>
+      <div><span>事業所が閉じた理由の1位</span><b>人員の不足</b><small>2024年6〜8月の休止・廃止552事業所のうち255件。</small></div>
+    </div>
+    <div class="cycle bad">
+      <h3>人が辞めていく会社が抜け出せない悪循環</h3>
+      <ol><li>給料を上げられない</li><li>現場が疲れる</li><li>人間関係が崩れる</li><li>人が辞める</li><li>依頼を断り、売上が落ちる</li></ol>
+      <p>辞めた理由の1位は「職場の人間関係」（27.3%）。介護職員の給料は全産業平均より月8.2万円低く（2025年）、1人で訪問する不安から人は施設へ流れていきます。人を集めるだけでは、また同じことが起きます。</p>
+    </div>
+    <p class="note">出典：厚生労働省 介護給付費分科会 第242回 資料2・第259回 資料1、東京商工リサーチ（2025年12月・2026年1月公表）、厚生労働省「介護職員数の推移」「賃金構造基本統計調査」、介護労働安定センター「令和7年度 介護労働実態調査」。</p>
+  </div>
+</section>
+
+<section class="sec gray" id="founder">
+  <div class="wrap">
+    <div class="sh">
+      <span class="no">02　代表のエピソード</span>
+      <h2>施設で悩んだことが、在宅なら解決できると思った。</h2>
+    </div>
+    <div class="founder-wrap">
+      <img class="msg-photo" src="assets/lp/onishi-studio-wide.webp" alt="株式会社solmano 代表取締役 大西晃志" loading="lazy" width="1440" height="900">
+      <div class="msg">
+        <p>介護の仕事を始めて12年になります。最初は介護施設で、朝から夜まで働きました。想いのある人はいるのに、人が足りなくて、どれだけ頑張っても不適切なケアが起きる。友人の職場では虐待もありました。</p>
+        <p>そのあと定期巡回で、がん末期で寝たきりのおじいさんを担当しました。奥さんと二人の老老介護で、朝7時と夜22時に訪問しました。奥さんは水分や声かけで支え、約1ヶ月後、おじいさんは自宅で安らかに旅立ちました。</p>
+        <p>だから訪問介護で起業しました。自宅で最期を迎えられた方、「もう無理」と言われた施設や病院から家に戻れた方が増えました。それでも、今の地域だけではまったく足りません。訪問介護から業界を変えたい。一人でも多くの笑顔を守るために、力を貸してください。</p>
+        <p class="who"><b>株式会社solmano 代表取締役　大西 晃志</b></p>
+        <div class="sns"><a class="lnk" href="https://note.com/o_koji" target="_blank" rel="noopener">note</a><a class="lnk" href="https://www.youtube.com/@solmano-ft9lb/shorts" target="_blank" rel="noopener">YouTube</a><a class="lnk" href="https://www.tiktok.com/@kaigohukushisi_koji" target="_blank" rel="noopener">TikTok</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="model">
+  <div class="wrap">
+    <div class="sh">
+      <span class="no">03　人が集まった後の仕組み</span>
+      <h2>まず、生活できるお給料から。悪循環を逆向きに回します。</h2>
+      <p>人を集めるだけでは、また辞めていきます。集まった人がちゃんと生活できるお給料を受け取り、辞めずに続けられる。直営で積み重ねてきたそのやり方を、地域で訪問介護をやりたい方にお渡しします。</p>
+    </div>
+    <div class="cycle good">
+      <ol><li>生活できる給料を払う</li><li>賃上げの仕組みを現場に</li><li>利用者さんと家族が喜ぶ</li><li>依頼が増える</li><li>さらに採用できる</li></ol>
+    </div>
+    <ol class="model">
+      <li><span class="y">賃上げの仕組み ①</span><h3>1人あたり月70万円の売上</h3><p>これが黒字のライン。担当する利用者約10名、1日の訪問約7件の目安です。直営は9月約80万円、10月約76万円でした。</p></li>
+      <li><span class="y">賃上げの仕組み ②</span><h3>処遇改善加算をきちんと取る</h3><p>職員の給料のための加算を、取れるところまで取ります。請求と加算の取り方は本部が指導します。</p></li>
+      <li><span class="y">賃上げの仕組み ③</span><h3>移動と事務のムダを減らす</h3><p>訪問先を近くにまとめ、記録・事務は本部の型で。減らした時間の分だけ訪問に使えます。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec gray" id="company">
   <div class="wrap stores">
     <div>
       <div class="sh">
-        <span class="no">01　直営事業所</span>
-        <h2>本部が、自分たちで<br>事業所を運営しています。</h2>
-        <p>フランチャイズのやり方は、すべて直営の事業所で試したものです。開業から時間がたった3事業所は、いずれも黒字で、開業時の投資も回収しています。</p>
+        <span class="no">04　直営の実績</span>
+        <h2>直営5店舗。既存3店舗はすべて黒字・投資回収済みです。</h2>
       </div>
       <div class="tscroll">
         <table class="tbl">
@@ -309,166 +388,153 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           </tbody>
         </table>
       </div>
-    </div>
-    <div>
-      <img src="assets/lp/staff-team-1200.webp" alt="直営事業所のスタッフ" loading="lazy" width="1200" height="900">
       <div class="stat3">
-        <div><span>既存3事業所の収支</span><b>いずれも黒字・投資回収済み</b></div>
-        <div><span>訪問介護3事業所の月商合計</span><b class="tnum">約1,650万円</b></div>
-        <div><span>直営の求人応募数</span><b class="tnum">月15〜20件</b></div>
+        <div><span>訪問介護3店舗の月商合計</span><b class="tnum">約1,650万円</b></div>
+        <div><span>求人の応募数（半年以上継続）</span><b class="tnum">月15〜20件</b></div>
+        <div><span>職員1人あたり月商（9月・10月）</span><b class="tnum">約80万・約76万円</b></div>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="sec gray" id="model">
-  <div class="wrap">
-    <div class="sh">
-      <span class="no">02　事業の進め方</span>
-      <h2>訪問介護から始めて、3年目に定期巡回を加えます。</h2>
-      <p>いきなり24時間のサービスは始めません。まず訪問介護で採用・営業・請求を安定させ、地域の公募にあわせて、同じ拠点・同じ職員で定期巡回・随時対応型訪問介護看護を加えます。</p>
+    <div>
+      <h3 style="font-size:1rem;margin-bottom:10px">直営1店舗の実績に、加盟店の費用を当てはめると（2026年10月）</h3>
+      <table class="tbl">
+        <tr><td>売上</td><td class="r">567万円</td></tr>
+        <tr><td>人件費</td><td class="r">−329万円</td></tr>
+        <tr><td>拠点の経費（売上の約10%）</td><td class="r">−57万円</td></tr>
+        <tr><td>本部費（独立1拠点で最低限）</td><td class="r">−13万円</td></tr>
+        <tr><td>ロイヤリティ（売上の5%）</td><td class="r">−28万円</td></tr>
+        <tr class="em"><td>残る利益</td><td class="r">月 約140万円</td></tr>
+      </table>
+      <p class="note">年間にすると約1,680万円で、加盟店モデル2年目の営業利益（1,767万円）とほぼ同じ水準です。直営の実績に本部費とロイヤリティを当てはめた試算で、収益を保証するものではありません。</p>
     </div>
-    <ol class="model">
-      <li><span class="y">1年目</span><h3>訪問介護を立ち上げる</h3><p>常勤換算3名から6名へ。ケアマネジャーや地域包括との関係をつくります。</p></li>
-      <li><span class="y">2年目</span><h3>運営を安定させる</h3><p>職員6名で安定運営しながら、定期巡回の公募・指定の準備を進めます。</p></li>
-      <li><span class="y">3年目</span><h3>定期巡回を加える</h3><p>25ヶ月目から定期巡回を開始し、職員11名の体制にします。追加の加盟金はかかりません。</p></li>
-    </ol>
   </div>
 </section>
 
 <section class="sec" id="simulation">
   <div class="wrap">
     <div class="sh">
-      <span class="no">03　収支の試算</span>
-      <h2>加盟店モデルの3年間の収支</h2>
-      <p>直営の実績をもとに、加盟店が1事業所を開業した場合の収支を試算しました。前提条件と月ごとの内訳は、PDFですべてご覧いただけます。</p>
+      <span class="no">05　加盟店モデルの数字</span>
+      <h2>3ヶ月目に単月黒字、11ヶ月目に回収。2年目の営業利益は1,767万円。</h2>
+      <p>訪問介護から始めるモデルです。1人あたり月商は、直営の実績より低めに置いています。</p>
     </div>
     <div class="keyline">
       <div><span>単月黒字</span><b>3ヶ月目</b></div>
-      <div><span>累計で黒字（投資回収）</span><b>11ヶ月目</b></div>
-      <div><span>3年間の営業利益</span><b>5,175万円</b></div>
+      <div><span>累計で回収</span><b>11ヶ月目</b></div>
+      <div><span>2年目の営業利益</span><b>1,767万円</b></div>
     </div>
     <div class="tscroll">
       <table class="tbl">
-        <thead><tr><th>（万円）</th><th class="r">1年目</th><th class="r">2年目</th><th class="r">3年目</th></tr></thead>
+        <thead><tr><th>加盟店モデル</th><th class="r">1年目</th><th class="r">2年目</th></tr></thead>
         <tbody>
-          <tr><td>売上</td><td class="r">3,853</td><td class="r">5,473</td><td class="r">8,534</td></tr>
-          <tr class="em"><td>営業利益</td><td class="r">790</td><td class="r">1,767</td><td class="r">2,617</td></tr>
-          <tr><td>営業利益率</td><td class="r">20.5%</td><td class="r">32.3%</td><td class="r">30.7%</td></tr>
-          <tr><td>職員数（常勤換算・平均）</td><td class="r">4.8名</td><td class="r">6名</td><td class="r">9.3名</td></tr>
-          <tr><td>職員1人あたり月商</td><td class="r">67.6</td><td class="r">76.0</td><td class="r">76.9</td></tr>
+          <tr><td>売上</td><td class="r">3,853万円</td><td class="r">5,473万円</td></tr>
+          <tr><td>月の売上（平均）</td><td class="r">321万円</td><td class="r">456万円</td></tr>
+          <tr><td>職員1人あたり月商</td><td class="r">67.6万円</td><td class="r">76万円</td></tr>
+          <tr class="em"><td>営業利益</td><td class="r">790万円</td><td class="r">1,767万円</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="note">上の表はプランA（3年目から定期巡回を加える場合）です。地域の公募の状況により初年度から定期巡回を始める場合（プランB）は、8ヶ月目に累計黒字、3年間の営業利益6,787万円の試算です。</p>
-    <div class="pdfs">
-      <a class="btn btn-sub" href="apollon-care-simulation.pdf" target="_blank" rel="noopener">収支シミュレーション（PDF）を開く</a>
-      <a class="btn btn-sub" href="apollon-care-fc-guide.pdf" target="_blank" rel="noopener">加盟説明資料（PDF）を開く</a>
-    </div>
-    <p class="note">※一定の条件による試算であり、売上・利益・投資回収を保証するものではありません。介護報酬は約2ヶ月後に入金されるため、開業後しばらくは手元資金が減ります（17ヶ月目にプラスに戻る試算です）。人件費は処遇改善加算を含む給与、諸費用には家賃・光熱費・ソフト・ガソリン・広告・保険・車両・通勤手当などを含みます。地域、採用、人員配置、利用者数、加算の取得状況などにより結果は変わります。</p>
+    <p class="note">2年目の月商456万円は、直営1店舗の平均 約550万円より低い設定です。単月黒字は開業3ヶ月目に月の収支がプラス、回収は加盟金・開業前費用を差し引いた累計損益がプラスになる月です。収益を保証するものではありません。</p>
   </div>
 </section>
 
-<section class="sec gray" id="terms">
+<section class="sec gray" id="support">
   <div class="wrap">
     <div class="sh">
-      <span class="no">04　加盟条件と必要資金</span>
-      <h2>加盟条件と、開業に必要な資金</h2>
+      <span class="no">06　本部の支援</span>
+      <h2>循環の一つひとつを、本部が一緒に回します。</h2>
+    </div>
+    <div class="tscroll">
+      <table class="tbl">
+        <thead><tr><th style="width:9em">循環の段階</th><th>本部が一緒にやること</th></tr></thead>
+        <tbody>
+          <tr><td><b>人を集める</b></td><td>月15〜20件の応募を集めてきた求人の型、面接資料、短時間パートの採用</td></tr>
+          <tr><td><b>生活できる給料</b></td><td>収支の設計、処遇改善加算の取得と請求の指導、毎月の数字の確認</td></tr>
+          <tr><td><b>辞めない体制</b></td><td>サ責の複数名体制、同行・相談の仕組み、夜間の体制設計、近くの加盟店との連携</td></tr>
+          <tr><td><b>喜ばれるケア</b></td><td>研修、運営マニュアル、帳票・ICTの導入、模擬の実地指導</td></tr>
+          <tr><td><b>依頼を増やす</b></td><td>ケアマネ・相談支援・病院・地域包括への営業の流れづくり</td></tr>
+          <tr><td><b>定期巡回まで</b></td><td>公募・指定の支援、夜勤体制の設計、オペレーター集約。追加の加盟金0円・ロイヤリティ5%のまま</td></tr>
+          <tr><td><b>開業まで</b></td><td>事業計画書・資金繰り表のひな形と助言、物件選び、指定申請</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="roles">物件の確保、職員の採用と雇用、日々の運営は加盟店様。そのやり方と型を、本部が渡して伴走します。</p>
+    <ol class="flow" style="margin-top:28px">
+      <li><span class="when">ステップ1</span><div><h3>個別相談・エリア診断（無料）</h3><p>自治体の方針・公募の時期・競合・ニーズを本部が調べます。</p></div></li>
+      <li><span class="when">ステップ2</span><div><h3>加盟契約</h3><p>事業計画書・資金繰り表を作成（本部がひな形と助言）。</p></div></li>
+      <li><span class="when">ステップ3</span><div><h3>開業準備</h3><p>物件選定・指定申請・採用。契約から開業まで目安6ヶ月です。</p></div></li>
+      <li><span class="when">ステップ4</span><div><h3>開業</h3><p>訪問介護・障害福祉・自費の3本柱でスタート。</p></div></li>
+      <li><span class="when">ステップ5</span><div><h3>定期巡回を追加・毎月の確認</h3><p>公募に合わせて定期巡回を追加。売上・人件費・採用を本部と毎月確認します。</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="terms">
+  <div class="wrap">
+    <div class="sh">
+      <span class="no">07　加盟条件とお金</span>
+      <h2>大型施設も在庫も不要。初期費用は運転資金込みで約1,140万円。</h2>
     </div>
     <div class="terms">
       <div>
         <h3>加盟条件</h3>
         <table class="tbl">
-          <tr><td>加盟金</td><td class="r">150万円（0次加盟）<small>1次加盟以降は200万円。いずれも税別</small></td></tr>
+          <tr><td>加盟金（税別）</td><td class="r">0次加盟 150万円<small>通常（1次加盟以降）200万円</small></td></tr>
           <tr><td>ロイヤリティ</td><td class="r">売上総額の5%<small>処遇改善加算を含む売上総額が対象</small></td></tr>
-          <tr><td>定期巡回を加えるとき</td><td class="r">追加加盟金 0円<small>ロイヤリティは5%のまま</small></td></tr>
-          <tr><td>開業までの期間</td><td class="r">目安6ヶ月</td></tr>
+          <tr><td>定期巡回の追加</td><td class="r">追加の加盟金 0円<small>ロイヤリティは5%のまま</small></td></tr>
+          <tr><td>契約期間</td><td class="r">6年<small>自動更新</small></td></tr>
+          <tr><td>営業地域</td><td class="r">指定して守ります</td></tr>
+          <tr><td>自社の屋号のまま加盟</td><td class="r">アポロンパートナー制度<small>加盟金はFC＋50万円。支援・地域・期間はFCと同じ</small></td></tr>
         </table>
       </div>
       <div>
-        <h3>必要資金（0次加盟・プランAの場合）</h3>
+        <h3>初期費用（0次加盟・訪問介護から始めるモデル）</h3>
         <table class="tbl">
           <tr><td>加盟金</td><td class="r">150万円</td></tr>
           <tr><td>物件取得費<small>敷金・礼金など</small></td><td class="r">40万円</td></tr>
           <tr><td>人材採用費</td><td class="r">50万円</td></tr>
           <tr><td>什器備品</td><td class="r">100万円</td></tr>
-          <tr><td>運転資金<small>開業前2ヶ月の家賃・人件費と、介護報酬が入るまでの支出</small></td><td class="r">約800万円</td></tr>
+          <tr><td>運転資金（必要な最大額）<small>開業前の家賃・人件費と、介護報酬が入るまで（約2ヶ月）の支出</small></td><td class="r">約800万円</td></tr>
           <tr class="em"><td>合計</td><td class="r">約1,140万円</td></tr>
+          <tr><td>うち融資の目安／自己資金の目安</td><td class="r">約790万円／約353万円</td></tr>
         </table>
-        <p class="note">※加盟金〜什器備品の340万円は税別です。1次加盟以降は合計約1,190万円、プランBは約1,293万円（運転資金 約953万円）。施設や在庫は必要ありません。物件・地域・採用の状況により変わります。</p>
+        <p class="note">※加盟金〜什器備品は税別。1次加盟以降は約1,190万円。融資額は金融機関の審査によります。物件・地域・採用状況により変わります。</p>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec" id="support">
+<section class="sec gray" id="zero">
   <div class="wrap">
     <div class="sh">
-      <span class="no">05　本部の支援</span>
-      <h2>開業後も、3年間は毎月一緒に数字を確認します。</h2>
+      <span class="no">08　次の一歩</span>
+      <h2>0次加盟と、1月22日の発表会</h2>
     </div>
-    <ul class="sup">
-      <li><span class="k">01</span><span><b>開業準備</b>事業計画・資金計画・物件選び・指定申請</span></li>
-      <li><span class="k">02</span><span><b>採用</b>直営で使っている求人原稿・面接資料・定着の工夫</span></li>
-      <li><span class="k">03</span><span><b>営業</b>ケアマネジャー・病院・地域包括へのあいさつ回り</span></li>
-      <li><span class="k">04</span><span><b>請求・加算</b>加算の取得、返戻への対応、月次の確認</span></li>
-      <li><span class="k">05</span><span><b>収支管理</b>訪問介護と定期巡回をあわせた収支の管理</span></li>
-      <li><span class="k">06</span><span><b>定期巡回の公募</b>自治体への相談、指定の見込みの確認、申請準備</span></li>
-      <li><span class="k">07</span><span><b>夜間の体制</b>夜勤の採用計画、緊急時の対応の流れ</span></li>
-      <li><span class="k">08</span><span><b>夜間コールの受付</b>夜間の電話受付を本部の直営でまとめて対応</span></li>
-      <li><span class="k">09</span><span><b>月次の確認</b>売上・人件費・稼働率・採用状況を毎月確認</span></li>
-      <li><span class="k">10</span><span><b>加盟店どうしの連携</b>夜勤の協力、情報共有、人材の相互支援</span></li>
-    </ul>
-    <p class="roles">事業計画書・資金繰り表の作成と職員の採用は、加盟店様に行っていただきます。本部はひな形の提供と助言、採用のサポートを行います。</p>
+    <div class="terms">
+      <div class="zero-box">
+        <h3>0次加盟に申し込む</h3>
+        <ul>
+          <li>加盟金は特別価格 <b>150万円</b>（1次加盟以降は200万円・税別）</li>
+          <li>出店地のエリア診断と試算から始めます</li>
+          <li>代表の大西が、開業まで直接ご相談をお受けします</li>
+        </ul>
+      </div>
+      <div class="zero-box">
+        <h3>1月22日の発表会に参加する</h3>
+        <ul>
+          <li>会場で代表から直接ご説明します</li>
+          <li>直営の数字と加盟条件を、その場で確認できます</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">迷ったら、まずはオンライン事業説明（30分・無料）へ。あなたの地域・人数での数字をお出しします。</p>
   </div>
 </section>
 
-<section class="sec gray" id="open">
-  <div class="wrap">
-    <div class="sh">
-      <span class="no">06　開業までの流れ</span>
-      <h2>ご相談から開業まで</h2>
-    </div>
-    <ol class="flow">
-      <li><span class="when">ご相談</span><div><h3>資料請求・事業説明（オンライン30分）</h3><p>資料をお読みいただいたうえで、事業の内容と数字をご説明します。</p></div></li>
-      <li><span class="when">加盟前</span><div><h3>エリア診断・加盟前の書面説明</h3><p>ご希望の地域を本部が調べ、契約内容を書面でご説明します。</p></div></li>
-      <li><span class="when">1〜3ヶ月</span><div><h3>ご契約・法人と物件の準備</h3><p>事務所の選定、車両・備品、開業計画をつくります。</p></div></li>
-      <li><span class="when">3〜5ヶ月</span><div><h3>指定申請・採用</h3><p>指定申請と並行して、職員の採用を始めます。</p></div></li>
-      <li><span class="when">5〜6ヶ月</span><div><h3>研修・地域へのあいさつ</h3><p>直営事業所で研修を行い、ケアマネジャーへのあいさつを始めます。</p></div></li>
-      <li><span class="when">6ヶ月〜</span><div><h3>開業</h3><p>開業後は、採用・営業・請求・収支を本部と毎月確認します。</p></div></li>
-    </ol>
-    <p class="note">※期間は、法人の状況・物件・指定申請・採用の進み方により前後します。</p>
-  </div>
-</section>
-
-<section class="sec" id="zero">
-  <div class="wrap">
-    <div class="sh">
-      <span class="no">07　0次加盟</span>
-      <h2>0次加盟（先行募集）について</h2>
-      <p>本格的に加盟店を募集する前に、最初の加盟店様を「0次加盟」として募集しています。</p>
-    </div>
-    <div class="zero-box">
-      <table class="tbl">
-        <tr><td>0次加盟の加盟金</td><td class="r">150万円<small>税別</small></td></tr>
-        <tr><td>1次加盟以降の加盟金</td><td class="r">200万円<small>税別</small></td></tr>
-      </table>
-      <ul>
-        <li><b>エリアの優先案内</b>　ご希望の地域を優先してエリア診断します。</li>
-        <li><b>直営事業所での研修を優先</b>　開業前に、直営の現場で採用・営業・運営を経験できます。</li>
-        <li><b>本部の仕組みづくりに参加</b>　研修やマニュアルに、加盟店の声を反映します。</li>
-        <li><b>代表が直接担当</b>　代表の大西が、開業まで直接ご相談をお受けします。</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<section class="sec gray" id="area">
+<section class="sec" id="area">
   <div class="wrap check">
     <div class="sh" style="margin-bottom:0">
-      <span class="no">08　加盟前にご確認ください</span>
-      <h2>定期巡回は、どの地域でも始められるわけではありません。</h2>
-      <p>定期巡回は自治体の整備方針や公募の時期・枠によって、開設できるかどうかが変わります。そのため、加盟前に本部が地域を調べてからご提案します。</p>
+      <span class="no">09　加盟前にご確認ください</span>
+      <h2>リスクを隠さず、先に対策を用意しています。</h2>
+      <p>定期巡回は、自治体の整備方針や公募の時期・枠によって開設できるかが変わります。公募がない地域でも、訪問介護だけで運営できます。</p>
       <div class="diag" style="margin-top:20px">
         <h3>エリア診断（加盟前・無料）</h3>
         <ul><li>自治体の整備方針</li><li>公募の時期と枠</li><li>既存の事業所と競合</li><li>高齢者の人口とニーズ</li></ul>
@@ -479,34 +545,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <table class="tbl">
         <thead><tr><th style="width:11em">起こりうること</th><th>本部の備え</th></tr></thead>
         <tbody>
-          <tr><td><b>採用が進まない</b></td><td>求人原稿・媒体選び・面接資料・短時間パートの採用まで支援します。</td></tr>
+          <tr><td><b>採用が進まない</b></td><td>求人原稿・媒体選び・面接資料・短時間パートの採用・定着まで支援します。</td></tr>
           <tr><td><b>公募・指定が取れない</b></td><td>出店前に市役所へ相談し、別のエリアも一緒に検討します。</td></tr>
-          <tr><td><b>利用者が増えない</b></td><td>ケアマネジャー・病院・地域包括への営業を設計し、障害福祉や自費サービスも組み合わせます。</td></tr>
+          <tr><td><b>利用者が増えない</b></td><td>ケアマネ・病院・地域包括への営業を設計し、障害福祉や自費も組み合わせます。</td></tr>
           <tr><td><b>夜勤の人手が足りない</b></td><td>夜勤の採用を先に進め、近くの加盟店との協力と夜間コールの集約で負担を分けます。</td></tr>
           <tr><td><b>管理者に負担が集中する</b></td><td>サービス提供責任者を複数置き、業務を分けます。</td></tr>
-          <tr><td><b>移動に時間がかかる</b></td><td>受け入れるエリアを絞り、訪問ルートを組み直します。</td></tr>
+          <tr><td><b>売上を追いすぎて現場が崩れる</b></td><td>1人あたり月70万円の黒字ラインと人件費率を毎月確認します。</td></tr>
         </tbody>
       </table>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="founder">
-  <div class="wrap">
-    <div class="sh">
-      <span class="no">09　代表あいさつ</span>
-      <h2>地域に訪問介護を残すために</h2>
-    </div>
-    <div class="founder-wrap">
-    <img class="msg-photo" src="assets/lp/onishi-studio-wide.webp" alt="株式会社solmano 代表取締役 大西晃志" loading="lazy" width="1440" height="900">
-    <div class="msg">
-      <div>
-        <p>介護業界で12年、現場と経営の両方に関わってきました。訪問介護は利用したい方が増えている一方で、人手不足や経営難で事業所が減っています。</p>
-        <p>私たちは埼玉で事業所を運営し、採用や営業のやり方を少しずつ改善してきました。その方法を、同じように地域で訪問介護を続けたい方にお渡ししたいと考えています。まずは資料をお読みいただき、ご自身の地域で成り立つかを一緒に確かめさせてください。</p>
-        <p class="who"><b>株式会社solmano 代表取締役　大西 晃志</b></p>
-        <div class="sns"><a class="lnk" href="https://note.com/o_koji" target="_blank" rel="noopener">note</a><a class="lnk" href="https://www.youtube.com/@solmano-ft9lb/shorts" target="_blank" rel="noopener">YouTube</a><a class="lnk" href="https://www.tiktok.com/@kaigohukushisi_koji" target="_blank" rel="noopener">TikTok</a></div>
-      </div>
-    </div>
     </div>
   </div>
 </section>
@@ -515,15 +561,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="wrap">
     <div class="sh">
       <span class="no">10　よくあるご質問</span>
-      <h2>よくあるご質問</h2>
+      <h2>よくあるご質問に、数字でお答えします。</h2>
     </div>
     <div class="faq">
-      <details><summary>介護業界が未経験でも加盟できますか？</summary><p>加盟できます。ただし訪問介護には人員基準（管理者、サービス提供責任者、常勤換算2.5名以上の訪問介護員）があり、資格を持つ職員の採用が必要です。採用は本部がサポートします。</p></details>
-      <details><summary>オーナー自身に介護の資格は必要ですか？</summary><p>必須ではありません。事業所には、介護福祉士や実務者研修修了者などのサービス提供責任者を置く必要があります。</p></details>
-      <details><summary>ロイヤリティは何に対して5%ですか？</summary><p>処遇改善加算を含む売上総額の5%です。定期巡回を加えた後も5%のままです。</p></details>
-      <details><summary>必要資金はいくら用意すればよいですか？</summary><p>0次加盟・プランAの試算で約1,140万円です（加盟金など340万円〈税別〉と、運転資金の最大額 約800万円）。融資を受ける場合は、資料のひな形と助言で本部がサポートします。</p></details>
-      <details><summary>開業までどのくらいかかりますか？</summary><p>ご契約から開業まで、目安は6ヶ月です。物件・指定申請・採用の進み方により前後します。</p></details>
-      <details><summary>収支の試算どおりになりますか？</summary><p>保証はできません。試算は一定の条件にもとづくもので、地域・採用・利用者数・加算の取得状況などで変わります。前提条件は収支シミュレーション（PDF）と事業説明でご説明します。</p></details>
+      <details><summary>自己資金はいくら必要ですか？</summary><p>初期費用 約1,140万円のうち、融資の目安は約790万円。融資実行までの自己資金は約353万円です（モデル）。融資額は金融機関の審査によります。</p></details>
+      <details><summary>黒字になるのはいつですか？</summary><p>モデルでは3ヶ月目に単月黒字。加盟金など初期費用を差し引いた累計損益は11ヶ月目にプラスです。</p></details>
+      <details><summary>開業時の職員は何人ですか？</summary><p>管理者・サービス提供責任者・正社員の3名で、開業前月から。利用者が増えたら、1人あたりの売上を見ながら増員します。</p></details>
+      <details><summary>定期巡回の公募がない地域では？</summary><p>訪問介護だけで、1年目790万円・2年目1,767万円の営業利益（モデル）です。公募が出るまで訪問介護で運営できます。</p></details>
+      <details><summary>職員の採用は誰がしますか？</summary><p>採用（出稿・面接・採否）は加盟店様です。本部は、月15〜20件の応募を集めてきた直営の求人原稿・媒体選び・面接資料で支援します。</p></details>
+      <details><summary>介護報酬の入金はいつですか？</summary><p>サービス提供の約2ヶ月後です。入金までの不足分を運転資金（最大 約800万円）として初期費用に含めています。</p></details>
+      <details><summary>介護業界が未経験でも加盟できますか？</summary><p>加盟できます。オーナー自身の資格は必須ではありませんが、事業所にはサービス提供責任者など資格を持つ職員の配置が必要です。採用は本部がサポートします。</p></details>
     </div>
   </div>
 </section>
@@ -536,10 +583,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <table class="tbl">
       <tr><td style="width:8em">会社名</td><td>株式会社solmano</td></tr>
-      <tr><td>代表者</td><td>代表取締役　大西 晃志</td></tr>
+      <tr><td>ブランド名</td><td>アポロンケア（Apollon Care）</td></tr>
+      <tr><td>代表者</td><td>代表取締役　大西 晃志（介護業界12年。定期巡回の事業所を0から2店舗、約3年運営に関わってきました）</td></tr>
       <tr><td>所在地</td><td>〒344-0062 埼玉県春日部市八木崎町2-12 アルカディア春日部302</td></tr>
-      <tr><td>事業内容</td><td>訪問介護事業、定期巡回・随時対応型訪問介護看護事業、訪問介護フランチャイズ「アポロンケア」の運営</td></tr>
-      <tr><td>直営事業所</td><td>さいたま市岩槻区・さいたま市見沼区・越谷市・吉川市・上尾市</td></tr>
+      <tr><td>事業内容</td><td>訪問介護、介護保険サービス、障害福祉サービス、自費サービス、訪問介護フランチャイズ「アポロンケア」の運営</td></tr>
+      <tr><td>直営店舗</td><td>さいたま市岩槻区・さいたま市見沼区・越谷市・吉川市・上尾市</td></tr>
       <tr><td>お問い合わせ</td><td>090-4178-2043（担当：大西）<br>k.onishi@solmano24.com</td></tr>
     </table>
   </div>
