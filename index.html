@@ -504,6 +504,85 @@ b,strong{font-weight:900}
 .rthanks .acts{display:grid;gap:10px;margin-top:16px}
 .req.done .rform{display:none}.req.done .rthanks{display:block}
 @media(min-width:720px){.rform{padding:32px}.rform .two{grid-template-columns:1fr 1fr}.rthanks .acts{grid-template-columns:1fr 1fr}}
+/* teiki & profit (2026-12-20) */
+.sp{display:inline}@media(min-width:760px){.sp{display:none}}
+.tk-sub,.pf-sub{font-size:clamp(1.02rem,4.2vw,1.25rem);font-weight:900;color:var(--body);margin:-6px 0 22px;line-height:1.6}
+.pf-sub{color:var(--dsub);margin-bottom:12px}
+.tk-ic,.pf-ic{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--soft)}
+.tk-ic svg,.pf-ic svg{width:26px;height:26px;fill:none;stroke:var(--sun);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tk-intro{display:grid;gap:10px}
+.tk-pt{display:flex;gap:12px;align-items:flex-start;background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px}
+.tk-pt b{font-size:1rem}
+.tk-pt p{font-size:.9rem;color:var(--body);line-height:1.65}
+.tk-pt.on{border-color:var(--gold);background:#FFF8E1}
+.tk-pt.on .tk-ic{background:var(--gold)}.tk-pt.on .tk-ic svg{stroke:var(--ink)}
+.tk-day{margin-top:22px;background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:16px 14px}
+.tk-cap{font-weight:900;font-size:.92rem;margin-bottom:6px}
+.tk-day svg{width:100%;max-width:720px;margin:0 auto;height:auto;display:block}
+.tk-legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:.78rem;color:var(--body);font-weight:700}
+.tk-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.tk-legend .g{background:#C9B8A4}.tk-legend .o{background:var(--sun)}.tk-legend .r{background:var(--red);border-radius:50%}
+.tk-h3{font-size:clamp(1.15rem,4.8vw,1.5rem);margin:36px 0 14px}
+.tk-diff{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tk-d{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px 12px}
+.tk-d .tk-ic{width:40px;height:40px;border-radius:12px}.tk-d .tk-ic svg{width:22px;height:22px}
+.tk-d .k{font-weight:900;font-size:.95rem;margin:8px 0 4px}
+.tk-d .bf{font-size:.76rem;color:var(--muted);line-height:1.5}
+.tk-d .bf::before{content:"従来 ";font-weight:900}
+.tk-d .af{font-size:.9rem;font-weight:900;color:var(--sun);line-height:1.45;margin-top:4px;padding-top:6px;border-top:2px dashed var(--line)}
+.tk-d .af::before{content:"▼ 定期巡回";display:block;font-size:.7rem;color:var(--muted)}
+.tk-tbl{margin-top:4px}
+.tk-tbl table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;font-size:.78rem;line-height:1.45;background:#fff;border:2px solid var(--line);border-radius:16px;overflow:hidden}
+.tk-tbl th,.tk-tbl td{padding:10px 4px;text-align:center;border-bottom:1px solid var(--line);vertical-align:middle}
+.tk-tbl tbody th{width:22%;font-size:.74rem;color:var(--muted);text-align:left;padding-left:8px;background:var(--bg)}
+.tk-tbl thead th{font-size:.84rem;padding-top:12px;position:relative}
+.tk-tbl thead th:first-child{width:22%;background:var(--bg)}
+.tk-tbl thead img{width:40px;height:40px;object-fit:contain;margin:0 auto 2px}
+.tk-tbl td{color:var(--body)}
+.tk-tbl .me{background:#FFF1CC;color:var(--ink)}
+.tk-tbl td.me b{color:var(--sun)}
+.tk-tbl thead .me{background:var(--gold);padding-top:22px}
+.tk-badge{position:absolute;top:4px;left:50%;transform:translateX(-50%);font-size:.6rem;background:var(--red);color:#fff;border-radius:999px;padding:1px 7px;white-space:nowrap}
+.tk-tbl tr:last-child th,.tk-tbl tr:last-child td{border-bottom:none}
+.pf-h3{font-size:clamp(1.15rem,4.8vw,1.5rem);margin:30px 0 14px}
+.pf-mech{display:grid;gap:10px}
+.pf-m{display:flex;gap:12px;align-items:flex-start;background:var(--dcard);border:2px solid var(--dline);border-radius:16px;padding:14px;position:relative}
+.pf-m .no{position:absolute;top:-10px;left:-6px;width:26px;height:26px;border-radius:50%;background:var(--gold);color:var(--dark);font-weight:900;display:grid;place-items:center;font-size:.9rem}
+.pf-ic{background:rgba(255,201,74,.16)}.pf-ic svg{stroke:var(--gold)}
+.pf-m b{font-size:.98rem;line-height:1.45;color:#fff}
+.pf-m p{font-size:.84rem;color:var(--dsub);line-height:1.6;margin-top:4px}
+.pf-sim{margin-top:30px;background:#fff;color:var(--ink);border-radius:var(--r);padding:20px 16px;box-shadow:0 14px 36px rgba(0,0,0,.25)}
+.pf-simt{display:flex;align-items:center;gap:10px;font-weight:900;font-size:clamp(1.05rem,4.4vw,1.3rem)}
+.pf-simt img{width:52px;height:52px;object-fit:contain}
+.pf-big{display:grid;gap:10px;margin-top:12px}
+.pf-big>div{background:linear-gradient(180deg,#FFF7E0,#FFE9B8);border:3px solid var(--gold);border-radius:18px;padding:12px 14px 10px;text-align:center}
+.pf-big .k{font-weight:900;font-size:.92rem;color:var(--body)}
+.pf-big .v{font-weight:900;color:var(--sun);font-size:1.3rem;line-height:1.1}
+.pf-big .v b{font-size:clamp(3.6rem,17vw,5.4rem);letter-spacing:-.02em;margin:0 2px}
+.pf-big .v small{font-size:1.2rem;color:var(--ink)}
+.pf-bar{margin-top:16px}
+.pf-bar .lb{display:flex;justify-content:space-between;gap:8px;font-size:.8rem;font-weight:900;color:var(--body);margin-bottom:6px}
+.pf-bar .lb b{color:var(--sun)}
+.pf-bar .bar{height:30px;background:#E6EDF5;border-radius:999px;overflow:hidden}
+.pf-bar .bar i{display:flex;align-items:center;height:100%;background:var(--sun);border-radius:999px}
+.pf-bar .bar em{font-style:normal;color:#fff;font-weight:900;font-size:.74rem;padding-left:10px;white-space:nowrap}
+.pf-small{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.pf-small>div{background:var(--bg);border:2px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
+.pf-small .k{font-size:.72rem;font-weight:900;color:var(--muted)}
+.pf-small .v{font-weight:900;font-size:.82rem;line-height:1.2}
+.pf-small .v b{font-size:1.55rem;color:var(--dark)}
+.pf-small .s{font-size:.66rem;color:var(--muted)}
+.pf-cta{display:flex;justify-content:center;margin-top:24px}
+.pf-cta .btn{width:100%;max-width:460px}
+@media(min-width:760px){
+  .tk-intro{grid-template-columns:repeat(3,1fr)}
+  .tk-diff{grid-template-columns:repeat(4,1fr)}
+  .tk-day{padding:22px 26px}
+  .tk-tbl table{font-size:.95rem}.tk-tbl tbody th{font-size:.88rem}
+  .pf-mech{grid-template-columns:repeat(3,1fr)}
+  .pf-sim{padding:30px}
+  .pf-big{grid-template-columns:1fr 1fr}
+}
 </style>
 <!-- Google tag (Google Ads) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18555472637"></script>
@@ -568,6 +647,101 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <span>★ 0次加盟 募集中！ 創業メンバーを募集しています</span><span>★ 訪問介護フランチャイズ「アポロンケア」加盟店募集中</span><span>★ 既存の直営3店舗すべて黒字・投資回収済み</span><span>★ 2026年10月 吉川市に4店舗目オープン</span><span>★ 0次加盟の加盟金150万円（税別）</span><span>★ ロイヤリティ 総売上5%</span><span>★ 定期巡回を追加しても追加加盟金0円</span><span>★ 加盟前の無料エリア診断 実施中</span>
   <span>★ 0次加盟 募集中！ 創業メンバーを募集しています</span><span>★ 訪問介護フランチャイズ「アポロンケア」加盟店募集中</span><span>★ 既存の直営3店舗すべて黒字・投資回収済み</span><span>★ 2026年10月 吉川市に4店舗目オープン</span><span>★ 0次加盟の加盟金150万円（税別）</span><span>★ ロイヤリティ 総売上5%</span><span>★ 定期巡回を追加しても追加加盟金0円</span><span>★ 加盟前の無料エリア診断 実施中</span>
 </div></div>
+
+<!-- TEIKI：定期巡回とは -->
+<section class="sec cardbg tk" id="teiki">
+  <div class="wrap">
+    <span class="eyebrow">ABOUT ｜ 定期巡回・随時対応型訪問介護看護とは？</span>
+    <h2 class="h2">必要なときに、<br><span class="hl">必要な介護を。</span></h2>
+    <p class="tk-sub">24時間365日、自宅での暮らしを支える<br class="sp">新しい訪問介護の形。</p>
+
+    <div class="tk-intro">
+      <div class="tk-pt" data-rv><span class="tk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>従来の訪問介護</b><p>決められた時間に訪問し、身体介護や生活援助を提供します。</p></div></div>
+      <div class="tk-pt on" data-rv><span class="tk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span><div><b>定期巡回</b><p>短時間・複数回の訪問に加え、<span class="mark">緊急コールにも24時間365日</span>対応します。</p></div></div>
+      <div class="tk-pt" data-rv><span class="tk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/><path d="M12 10v4M10 12h4"/></svg></span><div><b>訪問看護と連携</b><p>介護度が高くなっても、自宅で暮らし続けられる環境をつくります。</p></div></div>
+    </div>
+
+    <div class="tk-day" data-rv>
+      <p class="tk-cap">1日の訪問イメージ</p>
+      <svg viewBox="0 0 640 250" role="img" aria-label="従来の訪問介護は1日2回・1時間ずつの訪問。定期巡回は1日6回の短時間訪問に加え、深夜や日中の緊急コールにも対応。">
+        <g font-size="22" font-weight="900" fill="#7A6352" text-anchor="middle"><text x="60" y="240">0時</text><text x="200" y="240">6時</text><text x="340" y="240">12時</text><text x="480" y="240">18時</text><text x="620" y="240">24時</text></g>
+        <g stroke="#EADCC4" stroke-width="2"><line x1="60" y1="20" x2="60" y2="215"/><line x1="200" y1="20" x2="200" y2="215"/><line x1="340" y1="20" x2="340" y2="215"/><line x1="480" y1="20" x2="480" y2="215"/><line x1="620" y1="20" x2="620" y2="215"/></g>
+        <rect x="60" y="150" width="140" height="65" fill="#1E3A5F" opacity=".06"/><rect x="527" y="150" width="93" height="65" fill="#1E3A5F" opacity=".06"/>
+        <text x="0" y="34" font-size="25" font-weight="900" fill="#5B4636">従来の訪問介護</text>
+        <rect x="60" y="48" width="560" height="44" rx="10" fill="#FFF8EC" stroke="#EADCC4" stroke-width="2"/>
+        <rect x="270" y="54" width="23" height="32" rx="6" fill="#C9B8A4"/><rect x="433" y="54" width="23" height="32" rx="6" fill="#C9B8A4"/>
+        <text x="0" y="134" font-size="25" font-weight="900" fill="#E06A0A">定期巡回</text>
+        <rect x="60" y="148" width="560" height="44" rx="10" fill="#FFF1CC" stroke="#FFC94A" stroke-width="2"/>
+        <g fill="#E06A0A"><rect x="223" y="156" width="8" height="28" rx="4"/><rect x="282" y="156" width="8" height="28" rx="4"/><rect x="340" y="156" width="8" height="28" rx="4"/><rect x="410" y="156" width="8" height="28" rx="4"/><rect x="480" y="156" width="8" height="28" rx="4"/><rect x="562" y="156" width="8" height="28" rx="4"/></g>
+        <g><circle cx="118" cy="170" r="15" fill="#D9484A"/><path d="M112 176h12M114 176v-6a4 4 0 0 1 8 0v6" stroke="#fff" stroke-width="2.4" fill="none"/><circle cx="380" cy="170" r="15" fill="#D9484A"/><path d="M374 176h12M376 176v-6a4 4 0 0 1 8 0v6" stroke="#fff" stroke-width="2.4" fill="none"/></g>
+      </svg>
+      <ul class="tk-legend"><li><i class="g"></i>従来：1回あたり長め・決まった時間</li><li><i class="o"></i>定期巡回：短時間・1日複数回</li><li><i class="r"></i>緊急コールに随時対応</li></ul>
+    </div>
+
+    <h3 class="tk-h3">従来の訪問介護との<span class="hl">4つの違い</span></h3>
+    <div class="tk-diff">
+      <div class="tk-d" data-rv><span class="tk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><p class="k">報酬体系</p><p class="bf">訪問ごとの報酬</p><p class="af">原則、月額包括報酬</p></div>
+      <div class="tk-d" data-rv><span class="tk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></svg></span><p class="k">訪問方法</p><p class="bf">計画に沿った訪問</p><p class="af">短時間・複数回の柔軟な訪問</p></div>
+      <div class="tk-d" data-rv><span class="tk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5"/></svg></span><p class="k">対応体制</p><p class="bf">主に日中・決まった時間</p><p class="af">24時間365日の定期訪問・随時対応</p></div>
+      <div class="tk-d" data-rv><span class="tk-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z"/></svg></span><p class="k">医療連携</p><p class="bf">必要に応じて個別に連携</p><p class="af">訪問看護事業所と連携</p></div>
+    </div>
+
+    <h3 class="tk-h3">訪問介護・訪問看護・定期巡回の<span class="hl">比較</span></h3>
+    <div class="tk-tbl" data-rv>
+      <table>
+        <thead><tr><th></th><th><img src="assets/lp/mascot-hands.webp" alt="" width="40" height="40" loading="lazy">訪問介護</th><th><img src="assets/lp/mascot-heart.webp" alt="" width="40" height="40" loading="lazy">訪問看護</th><th class="me"><span class="tk-badge">アポロンケア</span><img src="assets/lp/mascot-sunmoon.webp" alt="" width="40" height="40" loading="lazy">定期巡回</th></tr></thead>
+        <tbody>
+          <tr><th>主な担い手</th><td>ヘルパー</td><td>看護師など</td><td class="me">ヘルパー<br>＋看護師</td></tr>
+          <tr><th>主な内容</th><td>身体介護<br>生活援助</td><td>医療的ケア<br>健康管理</td><td class="me">介護・看護<br>見守り</td></tr>
+          <tr><th>報酬</th><td>訪問ごと</td><td>訪問ごと</td><td class="me"><b>月額包括</b></td></tr>
+          <tr><th>訪問の形</th><td>決まった時間</td><td>決まった時間</td><td class="me"><b>短時間・<br>1日複数回</b></td></tr>
+          <tr><th>夜間・緊急</th><td>日中が中心</td><td>24時間対応の<br>事業所あり</td><td class="me"><b>24時間<br>365日</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">※サービス内容・報酬は介護保険制度に基づく一般的な説明です。定期巡回は市区町村の指定が必要で、訪問看護は「一体型」は自事業所、「連携型」は連携先の訪問看護事業所が提供します。</p>
+  </div>
+</section>
+
+<!-- PROFIT：だからこそ高い収益性 -->
+<section class="sec dark pf" id="profit">
+  <div class="rbar" style="position:absolute;left:0;right:0;top:0"></div>
+  <div class="wrap">
+    <span class="eyebrow">PROFIT ｜ 収益性</span>
+    <h2 class="h2">だからこそ、<br><span class="hl">高い収益性</span>を目指せる。</h2>
+    <p class="pf-sub">社会に必要とされるサービスを、<br class="sp">持続可能なビジネスに。</p>
+    <p class="lead">アポロンケアでは、訪問介護と定期巡回を組み合わせることで、収益性とサービス品質の両立を目指します。</p>
+
+    <h3 class="pf-h3">収益性を支える<span class="hl">3つの仕組み</span></h3>
+    <div class="pf-mech">
+      <div class="pf-m" data-rv><span class="no">1</span><span class="pf-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 13l3 3 3-3M12 16v-3"/></svg></span><div><b>月額包括報酬による<br>安定した収益基盤</b><p>訪問回数ではなく月額で報酬が決まるため、毎月の売上が読みやすくなります。</p></div></div>
+      <div class="pf-m" data-rv><span class="no">2</span><span class="pf-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h6.5"/></svg></span><div><b>短時間・複数回訪問と<br>ルート最適化で生産性向上</b><p>近い利用者を効率よく回り、1人あたりの訪問件数を高めます。</p></div></div>
+      <div class="pf-m" data-rv><span class="no">3</span><span class="pf-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21V9l9-5 9 5v12"/><path d="M9 21v-6h6v6"/><circle cx="8" cy="11" r="1.3"/><circle cx="16" cy="11" r="1.3"/></svg></span><div><b>人材・事務所・管理業務を<br>活かした統合運営</b><p>訪問介護と同じ職員・事務所・管理体制で運営し、経営を効率化します。</p></div></div>
+    </div>
+
+    <div class="pf-sim" data-rv>
+      <p class="pf-simt"><img src="assets/lp/mascot-calc.webp" alt="電卓を持つアポロン君" width="64" height="64" loading="lazy">3年目の収益シミュレーション</p>
+      <div class="pf-big">
+        <div><p class="k">月間平均 営業利益</p><p class="v">約<b>218</b><small>万円</small></p></div>
+        <div><p class="k">年間 営業利益</p><p class="v">約<b>2,617</b><small>万円</small></p></div>
+      </div>
+      <div class="pf-bar" aria-label="月間平均売上 約711万円のうち、営業利益 約218万円（30.7%）">
+        <div class="lb"><span>月間平均売上 約711万円</span><span>営業利益率 <b>30.7%</b></span></div>
+        <div class="bar"><i style="width:30.7%"><em>利益 218万</em></i></div>
+      </div>
+      <div class="pf-small">
+        <div><p class="k">職員数</p><p class="v"><b>9.3</b>名</p><p class="s">常勤換算</p></div>
+        <div><p class="k">月間平均売上</p><p class="v">約<b>711</b>万円</p></div>
+        <div><p class="k">営業利益率</p><p class="v"><b>30.7</b>%</p></div>
+      </div>
+    </div>
+
+    <div class="pf-cta">
+      <a class="btn btn-req" href="#request"><span>無料で資料を受け取る<span class="sub">収支の内訳・前提条件もお届けします（1分で完了）</span></span></a>
+    </div>
+    <p class="note">※訪問介護と定期巡回の統合運営モデルにおける試算です（3年目から定期巡回を追加するプランの3年目）。収益を保証するものではなく、地域・人員配置・利用者数・指定状況等によって変動します。</p>
+  </div>
+</section>
 
 <!-- ZERO -->
 <section class="sec zero" id="zero">
