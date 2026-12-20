@@ -292,6 +292,8 @@ b,strong{font-weight:900}
 .invest .k{font-weight:900;color:var(--dmuted);font-size:.9rem}
 .invest .num{font-size:clamp(4rem,17vw,6.4rem);color:var(--gold)}
 .invest .num small{color:var(--dtext)}
+.invest .inv-num{max-width:none;white-space:nowrap;font-size:clamp(3.2rem,15vw,5.6rem)}
+.invest .inv-num small.pre{margin:0 2px 0 0}
 .invest p{color:var(--dsub);font-size:.9rem;line-height:1.7;max-width:420px}
 .invest .back{color:var(--gold);font-weight:900;margin-top:10px;font-size:.98rem}
 .invest img{position:absolute;right:10px;bottom:6px;width:96px}
@@ -662,8 +664,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
 
     <div class="tk-day" data-rv>
-      <p class="tk-cap">1日の訪問イメージ</p>
-      <svg viewBox="0 0 640 250" role="img" aria-label="従来の訪問介護は1日2回・1時間ずつの訪問。定期巡回は1日6回の短時間訪問に加え、深夜や日中の緊急コールにも対応。">
+      <p class="tk-cap">1日の訪問イメージ（例）</p>
+      <svg viewBox="0 0 640 250" role="img" aria-label="従来の訪問介護は1日2回・1時間ずつの訪問。定期巡回は短時間の定期訪問3回に加え、深夜の緊急コール1回にも対応した例。">
         <g font-size="22" font-weight="900" fill="#7A6352" text-anchor="middle"><text x="60" y="240">0時</text><text x="200" y="240">6時</text><text x="340" y="240">12時</text><text x="480" y="240">18時</text><text x="620" y="240">24時</text></g>
         <g stroke="#EADCC4" stroke-width="2"><line x1="60" y1="20" x2="60" y2="215"/><line x1="200" y1="20" x2="200" y2="215"/><line x1="340" y1="20" x2="340" y2="215"/><line x1="480" y1="20" x2="480" y2="215"/><line x1="620" y1="20" x2="620" y2="215"/></g>
         <rect x="60" y="150" width="140" height="65" fill="#1E3A5F" opacity=".06"/><rect x="527" y="150" width="93" height="65" fill="#1E3A5F" opacity=".06"/>
@@ -672,10 +674,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <rect x="270" y="54" width="23" height="32" rx="6" fill="#C9B8A4"/><rect x="433" y="54" width="23" height="32" rx="6" fill="#C9B8A4"/>
         <text x="0" y="134" font-size="25" font-weight="900" fill="#E06A0A">定期巡回</text>
         <rect x="60" y="148" width="560" height="44" rx="10" fill="#FFF1CC" stroke="#FFC94A" stroke-width="2"/>
-        <g fill="#E06A0A"><rect x="223" y="156" width="8" height="28" rx="4"/><rect x="282" y="156" width="8" height="28" rx="4"/><rect x="340" y="156" width="8" height="28" rx="4"/><rect x="410" y="156" width="8" height="28" rx="4"/><rect x="480" y="156" width="8" height="28" rx="4"/><rect x="562" y="156" width="8" height="28" rx="4"/></g>
-        <g><circle cx="118" cy="170" r="15" fill="#D9484A"/><path d="M112 176h12M114 176v-6a4 4 0 0 1 8 0v6" stroke="#fff" stroke-width="2.4" fill="none"/><circle cx="380" cy="170" r="15" fill="#D9484A"/><path d="M374 176h12M376 176v-6a4 4 0 0 1 8 0v6" stroke="#fff" stroke-width="2.4" fill="none"/></g>
+        <g fill="#E06A0A"><rect x="228" y="156" width="12" height="28" rx="5"/><rect x="335" y="156" width="12" height="28" rx="5"/><rect x="486" y="156" width="12" height="28" rx="5"/></g>
+        <g><circle cx="118" cy="170" r="15" fill="#D9484A"/><path d="M112 176h12M114 176v-6a4 4 0 0 1 8 0v6" stroke="#fff" stroke-width="2.4" fill="none"/></g>
       </svg>
-      <ul class="tk-legend"><li><i class="g"></i>従来：1回あたり長め・決まった時間</li><li><i class="o"></i>定期巡回：短時間・1日複数回</li><li><i class="r"></i>緊急コールに随時対応</li></ul>
+      <ul class="tk-legend"><li><i class="g"></i>従来：1回あたり長め・決まった時間</li><li><i class="o"></i>定期巡回：短時間の定期訪問 3回</li><li><i class="r"></i>＋緊急コール 1回（随時対応）</li></ul>
     </div>
 
     <h3 class="tk-h3">従来の訪問介護との<span class="hl">4つの違い</span></h3>
@@ -1010,23 +1012,23 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="sec soft" id="terms">
   <div class="wrap">
     <span class="eyebrow">START ｜ 初期費用と加盟条件</span>
-    <h2 class="h2">施設も、在庫もいらない。<br>初期費用は運転資金込みで<span class="hl">約1,140万円</span>。<br><small style="font-size:.6em">※0次加盟・プランAのモデル。1次加盟以降は約1,190万円</small></h2>
+    <h2 class="h2">施設も、在庫もいらない。<br>初期費用は運転資金込みで<span class="hl nw">約1,140万円</span>。<br><small style="font-size:.6em">※0次加盟・プランAのモデル。1次加盟以降は<span class="nw">約1,190万円</span></small></h2>
     <div class="terms">
       <div class="invest" data-rv>
         <p class="k">初期費用 合計（運転資金込み）</p>
-        <p class="num">約1,140<small>万円</small></p>
+        <p class="num inv-num"><small class="pre">約</small>1,140<small>万円</small></p>
         <p>指定申請・開設支援は本部支援内で完結。不動産・大型設備・在庫は不要です。</p>
-        <p class="back">11ヶ月目に累計損益がプラス（モデル）<br>3年累計 営業利益5,175万円</p>
+        <p class="back">11ヶ月目に累計損益がプラス（モデル）<br>3年累計 営業利益<span class="nw">5,175万円</span></p>
         <img src="assets/lp/mascot-calc.webp" alt="電卓を持つアポロン君" loading="lazy">
       </div>
       <div data-rv>
         <table class="itable">
-          <tr><td><span class="no">01</span>加盟金</td><td>150万円（0次加盟）／200万円（1次加盟以降）</td></tr>
+          <tr><td><span class="no">01</span>加盟金</td><td>150万円（0次加盟）／<span class="nw">200万円</span>（1次加盟以降）</td></tr>
           <tr><td><span class="no">02</span>物件取得費（敷金・礼金など）</td><td>40万円</td></tr>
           <tr><td><span class="no">03</span>人材採用費</td><td>50万円</td></tr>
           <tr><td><span class="no">04</span>什器備品</td><td>100万円</td></tr>
-          <tr><td><span class="no">05</span>運転資金（必要な最大額）</td><td>約800万円（プランA）／約953万円（プランB）<br><small>開業前2ヶ月の家賃・人件費と、介護報酬が入金されるまで（約2ヶ月）の支出</small></td></tr>
-          <tr><td>合計</td><td>約1,140万円（0次加盟・プランA）／約1,190万円（1次加盟以降）<br><small>プランBは約1,293万円。01〜04は税別</small></td></tr>
+          <tr><td><span class="no">05</span>運転資金（必要な最大額）</td><td>約800万円（プランA）／<span class="nw">約953万円</span>（プランB）<br><small>開業前2ヶ月の家賃・人件費と、介護報酬が入金されるまで（約2ヶ月）の支出</small></td></tr>
+          <tr><td>合計</td><td>約1,140万円（0次加盟・プランA）／<span class="nw">約1,190万円</span>（1次加盟以降）<br><small>プランBは<span class="nw">約1,293万円</span>。01〜04は税別</small></td></tr>
         </table>
         <div class="roy">
           <div><p>ロイヤリティ</p><b>総売上5%</b></div>
